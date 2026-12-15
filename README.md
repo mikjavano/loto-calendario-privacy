@@ -36,16 +36,16 @@ Per garantire trasparenza in fase di revisione, di seguito è riportato l'elenco
    - **Scopo:** Apertura della documentazione e supporto utente online (Guida Online).
    - **Utilizzo:** Permette di aprire in modo sicuro il browser predefinito di sistema tramite `Intent` quando l'utente sceglie l'opzione di guida online. L'applicazione non utilizza la rete per inviare dati personali o telemetria.
 2. **Rimozione vecchie autorizzazioni di archiviazione / USB:**
-   - Nella versione `4.0` non sono più dichiarate `MANAGE_EXTERNAL_STORAGE`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE` né `USB_PERMISSION`, in quanto il vecchio modulo di file manager integrato è stato dismesso e non viene più utilizzato.
+   - Nella versione `4.0` non sono più dichiarate `MANAGE_EXTERNAL_STORAGE`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE` né `USB_PERMISSION`, in quanto il vecchio modulo di file manager integrato è stato eliminato e non viene più utilizzato.
 
 ---
 
 ## ⌛ Changelog e Storico Aggiornamenti
 
 1. **Release 4.0 (`versionCode 4` — 14 Dicembre 2026):**
-   - Nuovo namespace/package `loto.calendario.version_4.lotocalendario` e allineamento dei metadati nel manifest (`LAST_UPDATED`, `WORKED_DAYS`, `WORKED_HOURS`, `BUILD_VERSION`).
+   - Nuovo namespace/package `loto.calendario.bauletto.lotocalendario` e allineamento dei metadati nel manifest (`LAST_UPDATED`, `WORKED_DAYS`, `WORKED_HOURS`, `BUILD_VERSION`).
    - Completamento e rifinitura del flusso **Salva con nome** collegato alla procedura guidata di creazione appuntamento, con passaggio dati pulito verso l'editor e rilascio/pulizia della memoria a fine operazione.
-   - Rimozione delle autorizzazioni di memoria/storage non più necessarie (`MANAGE_EXTERNAL_STORAGE`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`, `USB_PERMISSION`) e dismissione del vecchio file manager proprietario.
+   - Rimozione delle autorizzazioni di memoria/storage non più necessarie (`MANAGE_EXTERNAL_STORAGE`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE`, `USB_PERMISSION`) ed eliminazione del vecchio file manager proprietario.
    - Bonifica dei log superflui e preparazione del pacchetto per la revisione su Aptoide.
 2. **Release precedenti (storico):**
    - Rimozione della richiesta di permesso `com.android.vending.BILLING` dalle release precedenti e inserimento del dialog per l'accesso alla guida interna ed esterna.
